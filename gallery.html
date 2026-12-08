@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Gallery | Cream & Glaze</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="icon" href="images/logo.png">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header class="site-header">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="brand">
+                <img src="images/logo.png"
+                     alt="Cream and Glaze Logo">
+                <span>Cream &amp; Glaze</span>
+            </a>
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+                &#9776;
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="about.html">About Us</a></li>
+
+                <li><a href="products.html">Our Menu</a></li>
+
+                <li><a href="hampers.html">Gift Hampers</a></li>
+
+                <li>
+                    <a href="gallery.html" class="active">
+                        Gallery
+                    </a>
+                </li>
+
+                <li><a href="contact.html">Contact Us</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- GALLERY INTRODUCTION -->
+
+        <section class="bakery-gallery-hero">
+
+            <p class="menu-eyebrow">
+                A LITTLE LOOK INTO OUR KITCHEN
+            </p>
+
+            <h1>Sweet Moments, Beautiful Creations</h1>
+
+            <p>
+                Every creation has a story. Explore some of
+                our favourite cakes, freshly baked treats
+                and thoughtfully packed gifts, all crafted
+                with love and care.
+            </p>
+
+        </section>
+
+        <!-- PHOTO GALLERY -->
+
+        <section class="bakery-gallery-section">
+
+            <h2>Made with Love</h2>
+
+            <p class="gallery-instruction">
+                Click on any photograph to take a closer look.
+            </p>
+
+            <!-- CATEGORY FILTERS -->
+
+            <div class="gallery-filters">
+
+                <button class="filter-button active"
+                        data-filter="all">
+                    All
+                </button>
+
+                <button class="filter-button"
+                        data-filter="cakes">
+                    Cakes
+                </button>
+
+                <button class="filter-button"
+                        data-filter="cookies">
+                    Cookies
+                </button>
+
+                <button class="filter-button"
+                        data-filter="brownies">
+                    Brownies
+                </button>
+
+                <button class="filter-button"
+                        data-filter="chocolates">
+                    Chocolates
+                </button>
+
+                <button class="filter-button"
+                        data-filter="hampers">
+                    Gift Hampers
+                </button>
+
+            </div>
+
+            <div class="bakery-gallery-grid">
+
+<!-- CAKES -->
+
+<figure class="bakery-gallery-item"
+        data-category="cakes">
+
+        <button type="button"
+        class="cake-gallery-trigger"
+        onclick="event.stopPropagation(); document.getElementById('cakeGallery').showModal();">
+
+        <img src="images/cake1.jpeg"
+             alt="Celebration and customized cakes"
+             loading="lazy">
+
+        <figcaption>
+            Celebration &amp; Customized Cakes
+        </figcaption>
+
+        <span class="view-designs">
+            Explore All 8 Designs →
+        </span>
+
+    </button>
+
+</figure>
+
+
+                <!-- COOKIES -->
+
+<figure class="bakery-gallery-item"
+data-category="cookies">
+
+<button type="button"
+    class="cake-gallery-trigger"
+    onclick="document.getElementById('cookieGallery').showModal()">
+
+<img src="images/cookies.jpeg"
+     alt="Homemade cookies"
+     loading="lazy">
+
+<span class="gallery-card-title">
+    Cookies
+</span>
+
+<span class="view-designs">
+    Explore Our Cookie Collection →
+</span>
+
+</button>
+
+</figure>
+
+                <!-- BROWNIES -->
+
+                <figure class="bakery-gallery-item"
+        data-category="brownies">
+
+    <button type="button"
+    onclick="event.stopPropagation(); document.getElementById('brownieGallery').showModal();"
+            style="border: none; background: none; padding: 0; width: 100%; cursor: pointer;">
+
+        <img src="images/brownie-box.jpeg"
+             alt="Assorted Chocolate Brownies"
+             loading="lazy">
+
+        <figcaption>
+            <span class="gallery-card-title">
+                Chocolate Brownies
+            </span>
+
+            <span class="gallery-card-subtitle">
+                Explore Our Brownie Collection
+            </span>
+        </figcaption>
+
+    </button>
+
+</figure>
+
+                <!-- CHOCOLATES -->
+
+                <figure class="bakery-gallery-item"
+                data-category="chocolates">
+        
+            <button type="button"
+                    onclick="document.getElementById('chocolateGallery').showModal()"
+                    style="border: none; background: none; padding: 0; width: 100%; cursor: pointer;">
+        
+                <img src="images/chocolates.jpeg"
+                     alt="Handcrafted Chocolates"
+                     loading="lazy">
+        
+                <span class="gallery-card-title">
+                    Handcrafted Chocolates
+                </span>
+        
+                <span class="gallery-card-subtitle">
+                    Explore Our Chocolate Collection
+                </span>
+        
+            </button>
+        
+        </figure>
+
+                <!-- HAMPERS -->
+
+                <figure class="bakery-gallery-item"
+                data-category="hampers">
+        
+            <button type="button"
+                    onclick="document.getElementById('hamperGallery').showModal()"
+                    style="border: none; background: none; padding: 0; width: 100%; cursor: pointer;">
+        
+                <img src="images/hamper1.jpeg"
+                     alt="Luxury Gift Hampers"
+                     loading="lazy">
+        
+                <span class="gallery-card-title">
+                    Gift Hampers
+                </span>
+        
+                <span class="gallery-card-subtitle">
+                    Explore Our Gifting Collection
+                </span>
+        
+            </button>
+        
+        </figure>
+
+        </div>
+
+        </section>
+
+        <!-- VIDEO GALLERY -->
+
+        <section class="bakery-video-section">
+
+            <p class="menu-eyebrow">
+                BEHIND THE SWEETNESS
+            </p>
+
+            <h2>Little Moments from Our Kitchen</h2>
+
+            <p>
+                Take a closer look at some of our delicious
+                creations through these little videos.
+            </p>
+
+            <div class="bakery-video-grid">
+
+                <article class="bakery-video-card">
+
+                    <video controls playsinline
+                           preload="metadata">
+                        <source src="images/brownie.mp4"
+                                type="video/mp4">
+                    </video>
+
+                    <h3>Chocolate Brownies</h3>
+
+                </article>
+
+                <article class="bakery-video-card">
+
+                    <video controls playsinline
+                           preload="metadata">
+                        <source src="images/cookies.mp4"
+                                type="video/mp4">
+                    </video>
+
+                    <h3>Freshly Baked Cookies</h3>
+
+                </article>
+
+                <article class="bakery-video-card">
+
+                    <video controls playsinline
+                           preload="metadata">
+                        <source src="images/butterfly.mp4"
+                                type="video/mp4">
+                    </video>
+
+                    <h3>Butterfly Cake</h3>
+
+                </article>
+
+                <article class="bakery-video-card">
+
+                    <video controls playsinline
+                           preload="metadata">
+                        <source src="images/rose.mp4"
+                                type="video/mp4">
+                    </video>
+
+                    <h3>Rose Cake</h3>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ORDER SECTION -->
+
+        <section class="hamper-cta gallery-final-cta">
+
+            <h2>Found Something You Love?</h2>
+
+            <p>
+                Let us create something just as special for you.
+                Get in touch to discuss your next order.
+            </p>
+
+            <a href="https://wa.me/917827426467"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="hamper-button">
+                Order via WhatsApp
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <h3>Cream &amp; Glaze</h3>
+
+                <p>
+                    Crafted with Love &amp; Served with Care
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h4>Quick Links</h4>
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="products.html">Our Menu</a>
+                <a href="hampers.html">Gift Hampers</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact Us</a>
+
+            </div>
+
+            <div class="footer-contact">
+
+                <h4>Contact Us</h4>
+
+                <p>Shalimar Bagh, Delhi, India</p>
+
+                <a href="tel:+917827426467">
+                    +91 78274 26467
+                </a>
+                <p class="footer-instagram">
+                    <a href="https://www.instagram.com/cream_n_glaze/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Follow us on Instagram @cream_n_glaze
+                    </a>
+                </p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 Cream &amp; Glaze.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- PHOTO POPUP -->
+
+    <dialog id="bakeryLightbox"
+            class="photo-gallery"
+            aria-label="Product photograph">
+
+        <button id="closeLightbox"
+                class="gallery-close"
+                aria-label="Close photograph">
+            &times;
+        </button>
+
+        <img id="lightboxImage" alt="">
+
+        <p id="lightboxCaption"></p>
+
+    </dialog>
+<!-- CAKE PHOTO GALLERY -->
+
+<dialog id="cakeGallery" class="cake-gallery-dialog">
+
+    <button type="button"
+            class="cake-gallery-close"
+            aria-label="Close gallery"
+            onclick="document.getElementById('cakeGallery').close()">
+        &times;
+    </button>
+
+    <h2>Celebration &amp; Customized Cakes</h2>
+
+    <p>Explore our handcrafted cake designs.</p>
+
+    <div class="cake-design-grid">
+
+        <img src="images/cake1.jpeg"
+             alt="Customized cake design 1">
+
+        <img src="images/cake2.jpeg"
+             alt="Customized cake design 2">
+
+        <img src="images/cake3.jpeg"
+             alt="Customized cake design 3">
+
+        <img src="images/Butterfly.jpeg"
+             alt="Butterfly cake">
+
+        <img src="images/fruit-cake.jpeg"
+             alt="Fresh fruit cake">
+
+        <img src="images/forest1.jpeg"
+             alt="Black Forest cake">
+
+        <img src="images/forest2.jpeg"
+             alt="Black Forest cake design">
+
+        <img src="images/brownie-cake.jpeg"
+             alt="Brownie cake">
+             <img src="images/Lavender doughnut cake.jpeg"
+             alt="Lavender doughnut themed cake"
+             loading="lazy">
+        
+        <img src="images/Two-tier rainbow unicorn cake.jpeg"
+             alt="Two-tier rainbow unicorn customised cake"
+             loading="lazy">
+        
+        <img src="images/Chocolate drip cake.jpeg"
+             alt="Chocolate drip celebration cake"
+             loading="lazy">
+        
+        <img src="images/Cricket-themed birthday cake.jpeg"
+             alt="Customised cricket themed birthday cake"
+             loading="lazy">
+    </div>
+
+</dialog>
+<!-- COOKIE PHOTO GALLERY -->
+
+<dialog id="cookieGallery" class="cake-gallery-dialog">
+
+    <button type="button"
+            class="cake-gallery-close"
+            aria-label="Close cookie gallery"
+            onclick="document.getElementById('cookieGallery').close()">
+        &times;
+    </button>
+
+    <h2>Our Cookie Collection</h2>
+
+    <p>
+        Freshly baked cookies, crafted with love
+        and beautifully packed for every occasion.
+    </p>
+
+    <div class="cake-design-grid">
+
+        <figure>
+            <img src="images/cookies.jpeg"
+                 alt="Chocolate chip cookies">
+            <figcaption>Chocolate Chip Cookies</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/cookie-tin.jpeg"
+                 alt="Cookie gift tin">
+            <figcaption>Cookie Gift Tin</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/cookie-scoop.jpeg"
+                 alt="Mini scoopable cookies">
+            <figcaption>Mini Scoopable Cookies</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/cookie-pack.jpeg"
+                 alt="Cookie packaging">
+            <figcaption>Cookie Packaging</figcaption>
+        </figure>
+
+    </div>
+
+</dialog>
+<!-- BROWNIES PHOTO GALLERY -->
+
+<dialog id="brownieGallery" class="cake-gallery-dialog">
+
+    <button type="button"
+            class="cake-gallery-close"
+            aria-label="Close gallery"
+            onclick="document.getElementById('brownieGallery').close()">
+        &times;
+    </button>
+
+    <h2>Chocolate Brownies</h2>
+
+    <p>Discover our rich and indulgent brownie collection.</p>
+
+    <div class="brownie-gallery-grid"
+         style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px;">
+
+        <figure>
+            <img src="images/brownie-box.jpeg"
+                 alt="Assorted Brownies"
+                 style="width: 100%;">
+            <figcaption>Assorted Brownies</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/brownie-cake.jpeg"
+                 alt="Chocolate Brownie Cake"
+                 style="width: 100%;">
+            <figcaption>Brownie Cake</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/brownie-pack.jpeg"
+                 alt="Brownie Gift Box"
+                 style="width: 100%;">
+            <figcaption>Brownie Gift Box</figcaption>
+        </figure>
+
+    </div>
+
+</dialog>
+<!-- CHOCOLATES PHOTO GALLERY -->
+
+<dialog id="chocolateGallery" class="cake-gallery-dialog">
+
+    <button type="button"
+            class="cake-gallery-close"
+            aria-label="Close gallery"
+            onclick="document.getElementById('chocolateGallery').close()">
+        &times;
+    </button>
+
+    <h2>Handcrafted Chocolates</h2>
+
+    <p>
+        Discover our delicious handcrafted chocolates,
+        made with love for every special occasion.
+    </p>
+
+    <div class="chocolate-gallery-grid"
+         style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px;">
+
+        <figure>
+            <img src="images/chocolates.jpeg"
+                 alt="Handcrafted Chocolates"
+                 style="width: 100%;">
+
+            <figcaption>
+                Handcrafted Chocolates
+            </figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/nut-chocolates.jpeg"
+                 alt="Fruit and Nut Chocolates"
+                 style="width: 100%;">
+
+            <figcaption>
+                Fruit &amp; Nut Chocolates
+            </figcaption>
+        </figure>
+
+    </div>
+
+</dialog>
+<!-- GIFT HAMPERS PHOTO GALLERY -->
+
+<dialog id="hamperGallery" class="cake-gallery-dialog">
+
+    <button type="button"
+            class="cake-gallery-close"
+            aria-label="Close gallery"
+            onclick="document.getElementById('hamperGallery').close()">
+        &times;
+    </button>
+
+    <h2>Gift Hampers</h2>
+
+    <p>
+        Thoughtfully curated gift hampers,
+        beautifully packaged for your special occasions.
+    </p>
+
+    <div class="hamper-gallery-grid"
+         style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px;">
+
+        <figure>
+            <img src="images/hamper1.jpeg"
+                 alt="Signature Gift Hamper"
+                 style="width: 100%;">
+
+            <figcaption>
+                Signature Gift Hamper
+            </figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/hamper2.jpeg"
+                 alt="Customized Gift Hamper"
+                 style="width: 100%;">
+
+            <figcaption>
+                Customized Gift Hamper
+            </figcaption>
+        </figure>
+
+    </div>
+
+</dialog>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

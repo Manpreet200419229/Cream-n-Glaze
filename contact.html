@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Cream &amp; Glaze</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/logo.png">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <header class="site-header">
+        <nav class="navbar">
+
+            <a href="index.html" class="brand">
+                <img src="images/logo.png" alt="Cream and Glaze Logo">
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false">
+                &#9776;
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="products.html">Our Menu</a></li>
+                <li><a href="hampers.html">Gift Hampers</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" class="active">Contact Us</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- CONTACT HERO -->
+
+        <section class="contact-hero">
+
+            <p class="contact-eyebrow">
+                SOMETHING SWEET STARTS HERE
+            </p>
+
+            <h1>Let's Bake Beautiful Moments</h1>
+
+            <p>
+                Planning a celebration, looking for a thoughtful gift,
+                or simply craving something sweet?
+                We would love to hear from you.
+            </p>
+
+        </section>
+
+        <!-- CONTACT INFORMATION AND FORM -->
+
+        <section class="bakery-contact-section">
+
+            <div class="bakery-contact-info">
+
+                <p class="contact-eyebrow">WE ARE HERE FOR YOU</p>
+
+                <h2>Get in Touch</h2>
+
+                <p>
+                    From personalized celebration cakes to freshly baked
+                    cookies and beautifully curated hampers, let us make
+                    your special moments a little sweeter.
+                </p>
+
+                <div class="contact-detail">
+                    <h3>Our Location</h3>
+                    <p>Shalimar Bagh, Delhi, India</p>
+                </div>
+
+                <div class="contact-detail">
+                    <h3>Call Us</h3>
+                    <a href="tel:+917827426467">
+                        +91 78274 26467
+                    </a>
+                </div>
+
+                <div class="contact-detail">
+                    <h3>WhatsApp Orders</h3>
+                    <p>
+                        Connect with us directly for orders,
+                        customization and enquiries.
+                    </p>
+
+                    <a class="bakery-whatsapp-btn"
+                       href="https://wa.me/917827426467"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Chat on WhatsApp
+                    </a>
+                </div>
+
+                <div class="contact-detail">
+                    <h3>Freshly Made to Order</h3>
+                    <p>
+                        Every order is prepared with love and care.
+                        Please contact us in advance to confirm availability.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- ORDER ENQUIRY FORM -->
+
+            <div class="bakery-contact-form">
+
+                <h2>Send an Enquiry</h2>
+
+                <p>Tell us what you have in mind.</p>
+
+                <form id="bakeryOrderForm">
+
+                    <div class="bakery-form-row">
+
+                        <div class="bakery-form-group">
+                            <label for="firstName">First Name *</label>
+                            <input type="text" id="firstName" required>
+                        </div>
+
+                        <div class="bakery-form-group">
+                            <label for="lastName">Last Name</label>
+                            <input type="text" id="lastName">
+                        </div>
+
+                    </div>
+
+                    <div class="bakery-form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" required>
+                    </div>
+
+                    <div class="bakery-form-group">
+                        <label for="product">What would you like to order? *</label>
+
+                        <select id="product" required>
+
+                            <option value="">Select a product</option>
+
+                            <option>Celebration &amp; Customized Cakes</option>
+                            <option>Dry Tea Cakes</option>
+                            <option>Muffins</option>
+                            <option>Cupcakes</option>
+                            <option>Biscuits</option>
+                            <option>Cookies</option>
+                            <option>Brownies</option>
+                            <option>Chocolates</option>
+                            <option>Gift Hampers</option>
+                            <option>Other Enquiry</option>
+
+                        </select>
+                    </div>
+
+                    <div class="bakery-form-group">
+                        <label for="occasion">Occasion</label>
+
+                        <select id="occasion">
+                            <option value="">Select an occasion</option>
+                            <option>Birthday</option>
+                            <option>Anniversary</option>
+                            <option>Wedding</option>
+                            <option>Festival</option>
+                            <option>Corporate Gifting</option>
+                            <option>Personal Treat</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div class="bakery-form-group">
+                        <label for="deliveryDate">
+                            Preferred Delivery Date
+                        </label>
+
+                        <input type="date" id="deliveryDate">
+                    </div>
+
+                    <div class="bakery-form-group">
+                        <label for="orderMessage">
+                            Tell Us More *
+                        </label>
+
+                        <textarea id="orderMessage"
+                            rows="5"
+                            placeholder="Flavour, quantity, cake design, customization or any special requirements..."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="bakery-submit-btn">
+                        Send Enquiry via WhatsApp
+                    </button>
+
+                    <p class="bakery-form-note">
+                        Your enquiry will open in WhatsApp for you to review and send.
+                        Orders are confirmed after discussion.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <!-- CLOSING SECTION -->
+
+        <section class="contact-closing">
+
+            <h2>From Our Oven to Your Heart</h2>
+
+            <p>
+                Crafted with Love &amp; Served with Care.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER WITHOUT LOGO -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <h3>Cream &amp; Glaze</h3>
+                <p>Crafted with Love &amp; Served with Care.</p>
+            </div>
+
+            <div class="footer-links">
+
+                <h4>Quick Links</h4>
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="products.html">Our Menu</a>
+                <a href="hampers.html">Gift Hampers</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact Us</a>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h4>Contact Us</h4>
+
+                <p>Shalimar Bagh, Delhi</p>
+
+                <a href="tel:+917827426467">
+                    +91 78274 26467
+                </a>
+
+                <a href="https://wa.me/917827426467">
+                    WhatsApp Us
+                </a>
+                <p class="footer-instagram">
+                    <a href="https://www.instagram.com/cream_n_glaze/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Follow us on Instagram @cream_n_glaze
+                    </a>
+                </p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Cream &amp; Glaze. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
