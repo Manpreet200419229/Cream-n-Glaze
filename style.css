@@ -2657,29 +2657,23 @@ html {
 }
 
 
-/* About Us - Full Cake Image */
+/* About Us - Complete Uncropped Photograph */
 
 .about-story-image {
     width: 100%;
+    height: auto;
+    max-height: none;
+    overflow: visible;
     align-self: start;
 }
 
 .about-story-image img {
-    width: 100%;
-    height: auto;
-    max-height: none;
-    max-width: none;
-    aspect-ratio: auto;
-    object-fit: contain;
     display: block;
+    width: 100%;
+    height: auto !important;
+    max-height: none !important;
+    max-width: 100%;
+    aspect-ratio: auto !important;
+    object-fit: contain !important;
     border-radius: 20px;
-}
-
-/* Larger image on desktop */
-
-@media (min-width: 1024px) {
-    .about-story {
-        grid-template-columns: 1.1fr 1fr;
-        align-items: start;
-    }
 }
